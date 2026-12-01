@@ -1,0 +1,710 @@
+/* =============================================================================
+   PALETA DE COLORES Y ESTILOS UNIFICADOS - INTER-SONIC (ISP)
+   Basado en la plantilla oficial de Catálogo
+   ============================================================================= */
+:root {
+  --azul-oscuro: #1e3a5f;
+  --azul-medio: #284b77;
+  --azul-hover: #162c47;
+  --verde: #4caf50;
+  --verde-claro: #7ed957;
+  --verde-oscuro: #3d8b40;
+  --amarillo-estrella: #f5c518;
+  --blanco: #ffffff;
+  --gris-fondo: #f5f5f5;
+  --gris-claro: #eef2f5;
+  --gris-texto: #555555;
+  --gris-texto-oscuro: #333333;
+  --gris-borde: #cccccc;
+  --gris-linea: #e2e8f0;
+  --rojo-error: #ef4444;
+  --rojo-alerta: #dc2626;
+  --sombra-card: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --sombra-modal: 0 20px 25px -5px rgba(0, 0, 0, 0.25);
+  --radio-borde: 10px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  background-color: var(--gris-fondo);
+  color: var(--gris-texto-oscuro);
+  line-height: 1.5;
+  overflow-x: clip;
+  overflow-y: auto;
+}
+
+/* Barras de desplazamiento visibles y funcionales en todo el sistema */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #64748b #e2e8f0;
+}
+
+*::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+
+*::-webkit-scrollbar-track {
+  background: #e2e8f0;
+  border-radius: 6px;
+}
+
+*::-webkit-scrollbar-thumb {
+  background-color: #64748b;
+  border-radius: 6px;
+  border: 2px solid #e2e8f0;
+}
+
+*::-webkit-scrollbar-thumb:hover {
+  background-color: #475569;
+}
+
+/* =============================================================================
+   BARRA DE NAVEGACIÓN (HEADER)
+   ============================================================================= */
+header.app-header {
+  background-color: var(--azul-oscuro);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.logo-texto {
+  color: var(--blanco);
+  font-size: 24px;
+  font-weight: 800;
+  letter-spacing: -0.5px;
+}
+
+.logo-sub {
+  color: var(--verde-claro);
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  display: block;
+}
+
+nav.main-nav {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+nav.main-nav button {
+  background: transparent;
+  border: none;
+  color: var(--blanco);
+  padding: 8px 16px;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+nav.main-nav button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--verde-claro);
+}
+
+nav.main-nav button.active {
+  background-color: var(--verde);
+  color: var(--blanco);
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.buscador-wrapper {
+  position: relative;
+}
+
+.buscador-wrapper input {
+  padding: 8px 16px;
+  border-radius: 20px;
+  border: 2px solid var(--verde-claro);
+  outline: none;
+  font-size: 13px;
+  width: 220px;
+  background-color: var(--blanco);
+  color: var(--gris-texto-oscuro);
+  transition: width 0.3s;
+}
+
+.buscador-wrapper input:focus {
+  width: 260px;
+}
+
+.btn-admin-header {
+  background-color: var(--verde-claro);
+  color: var(--azul-oscuro);
+  border: none;
+  padding: 8px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 13px;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-admin-header:hover {
+  background-color: var(--verde);
+  color: var(--blanco);
+}
+
+/* =============================================================================
+   BANNER DE OFERTA
+   ============================================================================= */
+.banner {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+  text-align: center;
+  padding: 45px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+.banner h1 {
+  font-size: 42px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.banner .oferta {
+  background-color: var(--verde);
+  display: inline-block;
+  padding: 16px 36px;
+  border-radius: 12px;
+  margin: 15px 0;
+  font-size: 26px;
+  font-weight: bold;
+  box-shadow: 0 4px 15px rgba(76, 175, 80, 0.4);
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.banner .oferta:hover {
+  transform: scale(1.03);
+}
+
+.banner p {
+  font-size: 18px;
+  color: #e2e8f0;
+  max-width: 650px;
+  margin: 0 auto;
+}
+
+/* =============================================================================
+   TÍTULOS DE SECCIÓN
+   ============================================================================= */
+.titulo-seccion-general {
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+  margin: 40px 0 25px;
+  color: var(--azul-oscuro);
+}
+
+.subtitulo-seccion {
+  text-align: center;
+  font-size: 15px;
+  color: var(--gris-texto);
+  margin-top: -15px;
+  margin-bottom: 30px;
+}
+
+/* =============================================================================
+   CATÁLOGO DE PLANES (GRID)
+   ============================================================================= */
+.planes-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  padding: 0 20px 40px;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.plan-card {
+  background-color: var(--blanco);
+  border-radius: var(--radio-borde);
+  width: 250px;
+  overflow: hidden;
+  box-shadow: var(--sombra-card);
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--gris-linea);
+}
+
+.plan-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.plan-card.destacado {
+  border: 2px solid var(--verde);
+  position: relative;
+}
+
+.tag-destacado {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background-color: var(--verde);
+  color: var(--blanco);
+  font-size: 10px;
+  font-weight: bold;
+  padding: 3px 8px;
+  border-radius: 10px;
+  text-transform: uppercase;
+}
+
+.plan-card-header {
+  background-color: var(--azul-oscuro);
+  color: var(--verde-claro);
+  text-align: center;
+  padding: 16px 12px;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.plan-card-body {
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.plan-card-body p.info-vel {
+  font-size: 15px;
+  color: var(--gris-texto-oscuro);
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.plan-card-body .precio {
+  font-size: 24px;
+  font-weight: 800;
+  color: var(--azul-oscuro);
+  margin-bottom: 20px;
+}
+
+.btn-plan {
+  display: block;
+  width: 100%;
+  padding: 10px 14px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  margin-bottom: 10px;
+  transition: all 0.2s ease;
+}
+
+.btn-llamar {
+  background-color: var(--blanco);
+  color: var(--azul-oscuro);
+  border: 2px solid var(--azul-oscuro);
+}
+
+.btn-llamar:hover {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+}
+
+.btn-comprar {
+  background-color: var(--verde);
+  color: var(--blanco);
+}
+
+.btn-comprar:hover {
+  background-color: var(--verde-oscuro);
+}
+
+/* =============================================================================
+   BENEFICIOS
+   ============================================================================= */
+.beneficios-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+  background-color: var(--blanco);
+  max-width: 1150px;
+  margin: 30px auto;
+  border-radius: 12px;
+  box-shadow: var(--sombra-card);
+}
+
+.beneficio-item {
+  flex: 1 1 220px;
+  text-align: center;
+  padding: 15px;
+}
+
+.beneficio-item .icono {
+  font-size: 38px;
+  margin-bottom: 10px;
+}
+
+.beneficio-item h3 {
+  font-size: 17px;
+  color: var(--azul-oscuro);
+  margin-bottom: 6px;
+}
+
+.beneficio-item p {
+  font-size: 13px;
+  color: var(--gris-texto);
+}
+
+/* =============================================================================
+   TABLA COMPARATIVA
+   ============================================================================= */
+.tabla-wrapper {
+  max-width: 1050px;
+  margin: 30px auto 50px;
+  padding: 0 20px;
+}
+
+.tabla-comparativa {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--blanco);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: var(--sombra-card);
+}
+
+.tabla-comparativa th {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+  padding: 14px 18px;
+  text-align: left;
+  font-size: 15px;
+}
+
+.tabla-comparativa td {
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--gris-linea);
+  font-size: 14px;
+}
+
+.tabla-comparativa tr:hover {
+  background-color: var(--gris-claro);
+}
+
+/* =============================================================================
+   TESTIMONIOS Y FAQ
+   ============================================================================= */
+.testimonios-section {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.testimonios-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.testimonio-card {
+  background-color: var(--blanco);
+  padding: 24px;
+  border-radius: 10px;
+  flex: 1 1 300px;
+  box-shadow: var(--sombra-card);
+  border-top: 4px solid var(--verde);
+}
+
+.estrellas {
+  color: var(--amarillo-estrella);
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.faq-section {
+  max-width: 850px;
+  margin: 40px auto 60px;
+  padding: 0 20px;
+}
+
+.faq-card {
+  background-color: var(--blanco);
+  border-radius: 8px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.06);
+  border: 1px solid var(--gris-linea);
+  overflow: hidden;
+}
+
+.faq-header {
+  padding: 16px 20px;
+  font-weight: bold;
+  font-size: 16px;
+  color: var(--azul-oscuro);
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.faq-body {
+  padding: 0 20px 16px;
+  color: var(--gris-texto);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* =============================================================================
+   FORMULARIO DE CONTACTO
+   ============================================================================= */
+.contacto-container {
+  max-width: 650px;
+  background-color: var(--blanco);
+  margin: 30px auto 60px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: var(--sombra-card);
+}
+
+.form-group {
+  margin-bottom: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--azul-oscuro);
+}
+
+.form-input, .form-select, .form-textarea {
+  width: 100%;
+  padding: 10px 14px;
+  border: 1px solid var(--gris-borde);
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.form-input:focus, .form-select:focus, .form-textarea:focus {
+  border-color: var(--verde);
+}
+
+.btn-submit-contacto {
+  width: 100%;
+  background-color: var(--verde);
+  color: var(--blanco);
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.btn-submit-contacto:hover {
+  background-color: var(--verde-oscuro);
+}
+
+/* =============================================================================
+   BOTÓN FLOTANTE DE WHATSAPP
+   ============================================================================= */
+.whatsapp-flotante {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  width: 60px;
+  height: 60px;
+  background-color: #25d366;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  text-decoration: none;
+  z-index: 9999;
+  cursor: pointer;
+  transition: transform 0.2s;
+  border: none;
+}
+
+.whatsapp-flotante:hover {
+  transform: scale(1.1);
+}
+
+/* =============================================================================
+   FOOTER
+   ============================================================================= */
+footer.app-footer {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+  text-align: center;
+  padding: 35px 20px;
+  margin-top: 50px;
+}
+
+footer.app-footer p {
+  margin-bottom: 8px;
+  font-size: 14px;
+  color: #cbd5e1;
+}
+
+.footer-redes {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 15px;
+}
+
+.footer-redes a {
+  color: var(--verde-claro);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 13px;
+}
+
+.footer-redes a:hover {
+  text-decoration: underline;
+}
+
+/* =============================================================================
+   MODALES (CONTRATAR, LLAMAR, PAGO, LOGIN)
+   ============================================================================= */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  padding: 20px 15px;
+  overflow-y: auto;
+}
+
+.modal-content {
+  background-color: var(--blanco);
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  border-radius: 12px;
+  box-shadow: var(--sombra-modal);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  margin: auto;
+  animation: modalFadeIn 0.2s ease-out;
+}
+
+@keyframes modalFadeIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.modal-header {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.modal-header h3 {
+  font-size: 18px;
+  color: var(--verde-claro);
+  margin: 0;
+}
+
+.modal-close-btn {
+  background: transparent;
+  border: none;
+  color: var(--blanco);
+  font-size: 22px;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.modal-body {
+  padding: 24px;
+  overflow-y: auto;
+  flex: 1;
+  min-height: 0;
+}
+
+/* Pasarela de pago logos */
+.metodos-pago-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.metodo-pago-card {
+  border: 2px solid var(--gris-linea);
+  border-radius: 8px;
+  padding: 12px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.metodo-pago-card:hover, .metodo-pago-card.seleccionado {
+  border-color: var(--verde);
+  background-color: rgba(76, 175, 80, 0.05);
+}
+
+.metodo-logo {
+  height: 38px;
+  object-fit: contain;
+}

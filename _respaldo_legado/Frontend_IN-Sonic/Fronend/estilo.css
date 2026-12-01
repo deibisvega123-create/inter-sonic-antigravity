@@ -1,0 +1,181 @@
+/* barra principal de botones */
+#barra {
+   background-color: darkslateblue;
+   padding: 15px 15px;
+}
+/* botones */
+#botones1 {
+    color: lawngreen;
+    margin-left: 70px;
+}
+#botones1:hover {
+    color: white;
+     text-decoration: underline;
+}
+
+#botones2 {
+    color: lawngreen;
+    margin-left: 70px;
+}
+#botones2:hover {
+    color: white;
+     text-decoration: underline;
+}
+
+#botones3 {
+    color: lawngreen;
+    margin-left: 70px;
+}
+#botones3:hover {
+    color: white;
+     text-decoration: underline;
+}
+
+#facturas {
+    margin-top: 70px;
+    font-size: 150%;
+    margin-left: 50px;
+    color: lawngreen;
+}
+#facturas:hover {
+    color: white;
+     text-decoration: underline;
+}
+.salir{
+    background-color: darkslateblue;
+    border-color: white;
+    color: white;
+    font-size: 30px;
+    border-radius: 30%;
+    width: 50px;
+}
+
+.cerrar {
+    color: lawngreen;
+    margin-top: 10px;
+    display: block;
+    text-decoration: none;
+    margin-left: 30px;
+    font-size: 20px;
+}
+.cerrar:hover {
+     text-decoration: underline;
+}
+/* botones */
+
+/* barra de busqueda*/
+#busqueda {
+   background-color: darkslateblue;
+   border-width: 2px;
+   border-color: blue;
+   color: lawngreen;
+   width: 300px;
+}
+
+#busqueda::placeholder {
+    color: lawngreen;
+}
+
+#busqueda::-webkit-search-cancel-button {
+  filter: invert(68%) sepia(85%) saturate(1354%) hue-rotate(86deg) brightness(118%) contrast(119%);
+  cursor: pointer;
+}
+/* barra de busqueda*/
+
+/* boton de la barra lateral*/
+#h {
+  background-color: transparent; /* Elimina el fondo azul del botón */
+  border: none;
+  color: #00ff66; /* Color verde del icono */
+  font-size: 2rem; /* Ajusta el tamaño de las tres rayas */
+  padding: 0;
+  line-height: 1;
+}
+
+#h:hover {
+  color:#ffffff; /* Color opcional al pasar el cursor */ 
+}
+/* boton de la barra lateral*/
+
+/* barra lateral*/
+#menuLateral,
+#menulateral .offcanvas-header,
+#menulateral .offcanvas-body {
+    background-color: darkslateblue !important;
+    color:  white;
+}
+/* barra lateral*/
+
+h2 {
+    text-align: center;
+    margin-top: 110px;
+}
+
+/* cartas de anuncio*/
+#carta1 {
+     background-color: darkslateblue;
+     text-align: center;
+     color: #00ff66;
+}
+
+#llama {
+    background-color: white;
+    color: #00ff66;
+    border-color: #00ff66;
+    border-radius: 20px;
+    width: 250px;
+}
+#llama:hover {
+     text-decoration: underline;
+}
+#compra {
+    background-color: darkslateblue;
+    color: #00ff66;
+    border-radius: 20px;
+    width: 250px;
+}
+
+#compra:hover {
+    text-decoration: underline ;
+}
+/* catas de anuncio*/
+
+/* barra final*/
+.final {
+    background-color: black;
+    padding: 2%;
+}
+.manual {
+    color: white;
+    margin-left: 30px;
+    text-decoration: none;
+}
+.manual:hover {
+    text-decoration: underline;
+}
+.soporte {
+    display: flex;
+
+}
+.watsap{
+    margin-left: 410px; 
+}
+.numero {
+    color: white;
+    margin-left: 4px;
+}
+
+.telefono {
+    color: white ;
+    margin-left: 50px;
+}
+
+.santiago {
+
+    background-color: white;
+    width: 398px;
+    height: 50px;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}

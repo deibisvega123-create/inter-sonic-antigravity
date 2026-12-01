@@ -1,0 +1,407 @@
+/* ============================================
+   VARIABLES DE COLOR
+   Aquí les damos un NOMBRE a cada color
+   para no repetir códigos hexadecimales
+   ============================================ */
+:root {
+  --azul-oscuro: #1e3a5f;
+  --verde: #4caf50;
+  --verde-claro: #7ed957;
+  --verde-oscuro: #3d8b40;
+  --amarillo-estrella: #f5c518;
+  --blanco: #ffffff;
+  --gris-fondo: #f5f5f5;
+  --gris-claro: #eef2f5;
+  --gris-texto: #555555;
+  --gris-texto-oscuro: #333333;
+  --gris-borde: #cccccc;
+  --gris-linea: #eeeeee;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: var(--gris-fondo);
+}
+
+/* --- BARRA DE NAVEGACIÓN --- */
+header {
+  background-color: var(--azul-oscuro);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+}
+
+.logo {
+  color: var(--blanco);
+  font-size: 22px;
+  font-weight: bold;
+}
+
+nav a {
+  color: var(--verde-claro);
+  text-decoration: none;
+  margin: 0 15px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.buscador input {
+  padding: 8px 12px;
+  border-radius: 20px;
+  border: 2px solid var(--verde-claro);
+  outline: none;
+}
+
+/* --- BANNER DE OFERTA --- */
+.banner {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.banner h1 {
+  font-size: 40px;
+}
+
+.banner .oferta {
+  background-color: var(--verde);
+  display: inline-block;
+  padding: 20px 30px;
+  border-radius: 10px;
+  margin: 20px 0;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+/* --- TÍTULO CATÁLOGO --- */
+.titulo {
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  margin: 30px 0;
+  color: var(--azul-oscuro);
+}
+
+/* --- TARJETAS DE PLANES --- */
+.planes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 0 20px 40px;
+}
+
+.plan {
+  background-color: var(--blanco);
+  border-radius: 10px;
+  width: 220px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+}
+
+.plan-titulo {
+  background-color: var(--azul-oscuro);
+  color: var(--verde-claro);
+  text-align: center;
+  padding: 12px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.plan-info {
+  padding: 15px;
+  text-align: center;
+}
+
+.plan-info p {
+  margin-bottom: 10px;
+}
+
+.precio {
+  font-size: 18px;
+  font-weight: bold;
+  color: var(--azul-oscuro);
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.btn-llamar {
+  background-color: var(--blanco);
+  color: var(--verde);
+  border: 2px solid var(--verde);
+}
+
+.btn-comprar {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+}
+
+/* --- SECCIÓN BENEFICIOS --- */
+.beneficios {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+  padding: 10px 20px 50px;
+}
+
+.beneficio {
+  background-color: var(--blanco);
+  border-top: 4px solid var(--verde);
+  border-radius: 8px;
+  width: 220px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.beneficio .icono {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.beneficio h3 {
+  color: var(--azul-oscuro);
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.beneficio p {
+  font-size: 13px;
+  color: var(--gris-texto);
+}
+
+/* --- TABLA COMPARATIVA --- */
+.comparativa {
+  padding: 20px 20px 50px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.comparativa table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--blanco);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.comparativa th {
+  background-color: var(--azul-oscuro);
+  color: var(--verde-claro);
+  padding: 12px;
+  font-size: 14px;
+}
+
+.comparativa td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid var(--gris-linea);
+  font-size: 14px;
+  color: var(--gris-texto-oscuro);
+}
+
+.comparativa tr:last-child td {
+  border-bottom: none;
+}
+
+/* --- TESTIMONIOS --- */
+.testimonios {
+  background-color: var(--azul-oscuro);
+  padding: 50px 20px;
+}
+
+.testimonios .titulo-seccion {
+  color: var(--blanco);
+  text-align: center;
+  font-size: 22px;
+  margin-bottom: 30px;
+}
+
+.lista-testimonios {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.testimonio {
+  background-color: var(--blanco);
+  border-radius: 8px;
+  padding: 20px;
+  width: 260px;
+}
+
+.testimonio .estrellas {
+  color: var(--amarillo-estrella);
+  margin-bottom: 8px;
+}
+
+.testimonio p {
+  font-size: 14px;
+  color: var(--gris-texto);
+  margin-bottom: 10px;
+}
+
+.testimonio .autor {
+  font-weight: bold;
+  color: var(--azul-oscuro);
+  font-size: 13px;
+}
+
+/* --- PREGUNTAS FRECUENTES --- */
+.faq {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 50px 20px;
+}
+
+.faq .titulo-seccion {
+  text-align: center;
+  color: var(--azul-oscuro);
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+.pregunta {
+  background-color: var(--blanco);
+  border-radius: 8px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.pregunta summary {
+  padding: 15px;
+  font-weight: bold;
+  color: var(--azul-oscuro);
+  cursor: pointer;
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.pregunta summary::after {
+  content: "+";
+  color: var(--verde);
+  font-size: 20px;
+}
+
+.pregunta[open] summary::after {
+  content: "−";
+}
+
+.pregunta p {
+  padding: 0 15px 15px;
+  color: var(--gris-texto);
+  font-size: 14px;
+}
+
+/* --- FORMULARIO DE CONTACTO --- */
+.contacto {
+  background-color: var(--gris-claro);
+  padding: 50px 20px;
+}
+
+.contacto .titulo-seccion {
+  text-align: center;
+  color: var(--azul-oscuro);
+  font-size: 22px;
+  margin-bottom: 25px;
+}
+
+.formulario {
+  max-width: 500px;
+  margin: 0 auto;
+  background-color: var(--blanco);
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.formulario input,
+.formulario select,
+.formulario textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid var(--gris-borde);
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+}
+
+.formulario button {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--verde);
+  color: var(--blanco);
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.formulario button:hover {
+  background-color: var(--verde-oscuro);
+}
+
+/* --- BOTÓN FLOTANTE WHATSAPP --- */
+.whatsapp-flotante {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background-color: var(--verde);
+  color: var(--blanco);
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  text-decoration: none;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* --- PIE DE PÁGINA --- */
+footer {
+  background-color: var(--azul-oscuro);
+  color: var(--blanco);
+  text-align: center;
+  padding: 25px 15px;
+  font-size: 14px;
+}
+
+footer .redes {
+  margin-top: 10px;
+}
+
+footer .redes a {
+  color: var(--verde-claro);
+  margin: 0 8px;
+  text-decoration: none;
+  font-weight: bold;
+}

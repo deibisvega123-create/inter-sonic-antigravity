@@ -1,0 +1,125 @@
+.titulo {
+    color: black;
+    width: 1470px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-left: 20px;
+}
+.hola {
+   font-size: 40px;
+   margin-left: 20px;
+   margin-top: 5px;
+
+}
+.facturas {
+    font-size: 64px;
+}
+.int {
+    width: 90px;
+    height: 90px;
+    margin-right: 40px;
+}
+
+.parrafo {
+    font-size: 20px;
+    color: rgba(0, 0, 0, 0.5);
+    margin-left: 25px;
+
+}
+
+hr {  border: none;
+    border-top: 6px solid  blue;
+     width: 90%;
+      margin: auto;
+      border-radius: 5px;
+}
+/* catas de anuncio*/
+.informacion {
+    display: flex;
+    gap: 195px;
+    justify-content: center;
+}
+#cartas {
+    border-style: solid;
+    border-color: darkslateblue;
+    border-radius: 5px;
+    border-width: 4px;
+}
+
+
+h2 {
+    margin-left: 22px ;
+}
+
+h5 {
+    margin-left: 30px;
+}
+
+
+
+
+/* barra de botones*/
+.barradebotones{
+    display: flex;
+    width: 1080px;
+    height: 100px;
+    justify-content: center;
+    margin: 0 auto;
+    border-radius: 10px;
+    border-color:darkslateblue ;
+    border-style: solid;
+    border-width: 4px;
+    gap: 100px;
+    align-items: center;
+}
+.botones {
+    color: darkslateblue ;
+    border: 4px solid #04AA6D;
+    border-radius: 6px;
+    font-size: 25px;
+    text-decoration: none;
+    width: 170px;
+    padding: 10px;
+    text-align: center;
+}
+.botones:hover {
+    background-color: darkslateblue;
+    color: #04AA6D ;
+    border: none;
+}
+
+/* Tabla*/
+
+table {
+    border-collapse: separate;
+    width: 80%;
+    margin: auto;
+    border-radius: 5px;
+    overflow: hidden;
+    border-spacing: 0;
+    border: 4px solid darkslateblue ;
+}
+
+th, td {
+    border: 3px solid darkslateblue;
+    padding: 10px;
+    text-align: center;
+    color: rgba(0, 0, 0, 0.5);
+}
+.titulos {
+    color: black;
+}
+#i {
+ text-align: center;
+ color: black;
+}
+#i i {
+    margin-left: 6px;
+    margin-right: 6px;
+}
+
+#z {
+    color: black;
+}

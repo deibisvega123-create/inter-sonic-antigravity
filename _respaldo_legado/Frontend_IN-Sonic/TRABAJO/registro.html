@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+<title>Registrar Partido</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #f9fafa;
+        color: #1262bd;
+    }
+
+    .container {
+        max-width: 700px;
+        margin: 40px auto;
+        padding: 20px;
+    }
+
+    h1 {
+        color: #4c75f2;
+        margin-bottom: 5px;
+    }
+
+    .subtitle {
+        color: #7fa1c3;
+        margin-bottom: 25px;
+    }
+
+    .card {
+        background: #143a63;
+        padding: 25px;
+        border-radius: 15px;
+        box-shadow: 0 0 10px rgba(62, 136, 220, 0.3);
+    }
+
+    label {
+        font-size: 12px;
+        color: #7fa1c3;
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    input, select {
+        width: 100%;
+        padding: 12px;
+        border-radius: 10px;
+        border: 1px solid #5efc9b;
+        background: #1c4671;
+        color: #5bfa93;
+        margin-bottom: 15px;
+    }
+
+    .row {
+        display: flex;
+        gap: 10px;
+    }
+
+    .row div {
+        flex: 1;
+    }
+
+    .upload {
+        border: 2px dashed #5df87f;
+        padding: 30px;
+        text-align: center;
+        border-radius: 10px;
+        color: #4fe47c;
+        margin-bottom: 20px;
+        cursor: pointer;
+    }
+
+    .btn {
+        width: 100%;
+        padding: 15px;
+        background: #f7f8f8;
+        border: none;
+        border-radius: 12px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .btn:hover {
+        background: #5fe87d;
+    }
+
+    #hola {
+        margin-left: 20px;
+    }
+</style>
+
+</head>
+<body>
+
+   <nav class="navbar navbar-expand-lg" data-bs-theme="dark" style="background-color: darkslateblue;">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">IN-SONIC</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a type="button" class="btn btn-light" href="index.html" id="hola">INICIO</a>
+        </li>
+        <li class="nav-item">
+          <a type="button" class="btn btn-light" href="planes.html" id="hola">SISTEMA</a>
+        </li>
+        <li class="nav-item">
+          <a type="button" class="btn btn-light" href="facturacion.html" id="hola">FACTURACION</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" id="hola">
+            resultados
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="soporte.html">Soporte</a></li>
+            <li><a class="dropdown-item" href="tiket.html">crear factura</a></li>
+            <li><a class="dropdown-item" href="usuarios.html">usuarios</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+    <h1>REGISTRAR REPORTE</h1>
+    <div class="subtitle">FORMULARIO DE REPORTE DE FALLAS Y USUARIOS</div>
+
+    <div class="card">
+
+        <label>PROBLEMA</label>
+        <select>
+            <option>Selecciona un PROBLEMA...</option>
+            <option>Modificacion de la empresa</option>
+            <option>Problema con USUARIO</option>
+        </select>
+
+        <div class="row">
+            <div>
+                <label>HORA DE INICIO DEL CAMBIO</label>
+                <input type="time">
+            </div>
+            <div>
+                <label>FINAL DEL TIEMPO DEL CAMBIO</label>
+                <input type="time">
+            </div>
+        </div>
+
+        <div class="row">
+            <div>
+                <label>🏠 motivo del cambio/falta </label>
+                <input type="text" placeholder="motivo del cambio">
+            </div>
+            <div>
+                <label>✈️ tipo de problema </label>
+                <input type="text" placeholder="tipo de problema">
+            </div>
+        </div>
+
+        <label>IMAGEN DE DIVULGACIÓN</label>
+        <div class="upload" onclick="document.getElementById('file').click()">
+            Arrastra aquí o haz clic para subir <br>
+            <small>PNG, JPG, WEBP - Máx. 10MB</small>
+            <input type="file" id="file" hidden>
+        </div>
+
+        <button class="btn">REGISTRAR CAMBIO EN AGENDA</button>
+
+    </div>
+</div>
+
+</body>
+</html>

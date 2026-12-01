@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+     <link rel="stylesheet" href="facturas.css">
+    <title>Facturas</title>
+</head>
+<body>
+  <a href="../Fronend/fronend.html" class="hola">
+    <i class="bi bi-arrow-left"></i></a>
+    <div class="titulo">
+         <h1 class="facturas">Mis Facturas</h1>
+        <img src="../imagenes/WhatsApp Image 2026-03-24 at 5.24.18 PM.png" alt="" width="90" height="90" class="int">
+    </div> <br>
+    <p class="parrafo">Historial de mis facturas</p> <br>
+    <hr>
+    <br> <br> <br>
+
+     <!-- cartas -->
+<div class="informacion">
+    <div class="card" style="width: 18rem;">
+  <div class="card-body" id="cartas">
+    <h5 class="card-title" id="pagadas"><i class="bi bi-check-lg me-2"></i>Facturas pagadas</h5>
+    <h2><i class="bi bi-currency-dollar"></i>1.000.000</h2>
+    <h5>4 Facturas</h5>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <div class="card-body" id="cartas">
+    <h5 class="card-title"><i class="bi bi-check-lg me-2"></i>Facturas pedientes</h5>
+    <h2><i class="bi bi-currency-dollar"></i>236.000</h2>
+    <h5>1 Facturas</h5>
+  </div>
+</div>
+
+<div class="card" style="width: 18rem;">
+  <div class="card-body" id="cartas">
+    <h5 class="card-title"><i class="bi bi-check-lg me-2"></i>Facturas vencidas</h5>
+    <h2><i class="bi bi-currency-dollar"></i>216.000</h2>
+    <h5>1 Facturas</h5>
+  </div>
+</div>
+</div> <br> <br> <br> <br>
+
+
+ <!-- barra de botones -->
+  <div class="barradebotones">
+    <a href=""class="botones">Todas</a>
+    <a href=""class="botones">Pagadas</a>
+    <a href=""class="botones">pendientes</a>
+    <a href=""class="botones">vencidas</a>
+  </div> <br> <br> <br> <br>
+
+ <!-- Tabla de facturas -->
+
+  <table>
+    <tr>
+      <th class="titulos">Factura</th>
+      <th class="titulos">Cliente</th>
+      <th class="titulos">Fecha</th>
+      <th class="titulos">Vencimiento</th>
+      <th class="titulos">Monto</th>
+      <th class="titulos">Estado</th>
+      <th class="titulos">Acciones</th>
+    </tr>
+    <tr>
+      <td><i class="bi bi-receipt" id="z"></i>F-2026-001</td>
+      <td>Janner Osorio</td>
+      <td>2026-02-01</td>
+      <td>2026-02-15</td>
+      <td><i class="bi bi-currency-dollar" id="z"> </i> 216</td>
+      <td>Pagada</td>
+      <td id="i"><i class="bi bi-eye"></i><i class="bi bi-download"></i><i class="bi bi-credit-card"></i></td>
+    </tr>
+    <tr>
+      <td><i class="bi bi-receipt" id="z"></i>F-2026-002</td>
+      <td>Janner Osorio</td>
+      <td>2026-02-25</td>
+      <td>2026-02-30</td>
+      <td><i class="bi bi-currency-dollar" id="z"> </i>236</td>
+      <td>Pendiente</td>
+      <td id="i"><i class="bi bi-eye"></i><i class="bi bi-download"></i><i class="bi bi-credit-card"></i></td>
+    </tr>
+    <tr>
+      <td><i class="bi bi-receipt" id="z"></i>F-2026-003</td>
+      <td>Janner Osorio</td>
+      <td>2026-03-01</td>
+      <td>2026-03-15</td>
+      <td><i class="bi bi-currency-dollar" id="z"> </i>216</td>
+      <td>Pagada</td>
+      <td id="i"><i class="bi bi-eye"></i><i class="bi bi-download"></i><i class="bi bi-credit-card"></i></td>
+    </tr>
+    <tr>
+      <td><i class="bi bi-receipt" id="z"></i>F-2026-003</td>
+      <td>Janner Osorio</td>
+      <td>2026-03-25</td>
+      <td>2026-03-30</td>
+      <td><i class="bi bi-currency-dollar" id="z"> </i>220</td>
+      <td>Pagada</td>
+      <td id="i"><i class="bi bi-eye"></i><i class="bi bi-download"></i><i class="bi bi-credit-card"></i></td>
+    </tr>
+    <tr>
+      <td><i class="bi bi-receipt" id="z"></i>F-2026-003</td>
+      <td>Janner Osorio</td>
+      <td>2026-04-01</td>
+      <td>2026-04-15</td>
+      <td><i class="bi bi-currency-dollar" id="z"> </i>216</td>
+      <td>Vencida</td>
+      <td id="i"><i class="bi bi-eye"></i><i class="bi bi-download"></i><i class="bi bi-credit-card"></i></td>
+    </tr>
+  </table>
+
+</body>
+</html>

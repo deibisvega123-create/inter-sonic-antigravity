@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+  <link rel="stylesheet" href="style.css">
+
+  <title>Clasificación General</title>
+</head>
+<body>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #0b1220;
+    color: #fff;
+}
+
+/* CONTENEDOR */
+.container {
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+}
+
+/* TITULOS */
+h2 {
+    color: #9ca3af;
+    letter-spacing: 2px;
+}
+
+/* TARJETAS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.card {
+    background: #111827;
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid #1f2937;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h1 {
+    margin: 0;
+    font-size: 40px;
+}
+
+.card p {
+    color: #9ca3af;
+}
+
+/* TABLA */
+.table-container {
+    margin-top: 40px;
+    background: #111827;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #1f2937;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+}
+
+th {
+    background: #0f172a;
+    color: #9ca3af;
+}
+
+tr {
+    border-bottom: 1px solid #1f2937;
+}
+
+tr:hover {
+    background: #1f2937;
+}
+
+/* INFO CARDS */
+.info-section {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.info-card {
+    background: #111827;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid #1f2937;
+}
+
+.info-card h3 {
+    margin-top: 0;
+}
+
+.info-card p {
+    color: #9ca3af;
+}
+
+/* SABIAS QUE */
+.highlight {
+    margin-top: 40px;
+    background: #1a0b0f;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #7f1d1d;
+}
+
+.highlight h4 {
+    color: #ef4444;
+    letter-spacing: 2px;
+}
+
+#hola {
+  margin-left: 20px;
+}
+
+
+</style>
+  <nav class="navbar navbar-expand-lg" data-bs-theme="dark" style="background-color: darkslateblue;">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">IN-SONIC</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a type="button" class="btn btn-light" href="index.html" id="hola">INICIO</a>
+        </li>
+        <li class="nav-item">
+          <a type="button" class="btn btn-light" href="planes.html" id="hola">SISTEMA</a>
+        </li>
+        <li class="nav-item">
+          <a type="button" class="btn btn-light" href="facturacion.html" id="hola">FACTURACION</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" id="hola">
+            resultados
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="soporte.html">Soporte</a></li>
+            <li><a class="dropdown-item" href="tiket.html">crear factura</a></li>
+            <li><a class="dropdown-item" href="registro.html">registrar usuario</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<div class="card custom-card mt-4">
+  <div class="table-responsive">
+    <table class="table custom-table mb-0">
+
+      <thead>
+        <tr>
+          <th>N° FACTURA</th>
+          <th>CLIENTE</th>
+          <th>PLAN</th>
+          <th>MONTO</th>
+          <th>FECHA</th>
+        </tr>
+      </thead>
+
+      <tbody>
+
+        <tr>
+          <td>FAC-2026-0412</td>
+          <td>Juan García</td>
+          <td>Premium 100 Mbps</td>
+          <td><strong>$45.000</strong></td>
+          <td>1 ago 2026</td>
+        </tr>
+
+        <tr>
+          <td>FAC-2026-0411</td>
+          <td>María López</td>
+          <td>Estándar 50 Mbps</td>
+          <td><strong>$35.000</strong></td>
+          <td>1 ago 2026</td>
+        </tr>
+
+        <tr>
+          <td>FAC-2026-0410</td>
+          <td>Ana Martínez</td>
+          <td>Ultra 200 Mbps</td>
+          <td><strong>$85.000</strong></td>
+          <td>1 ago 2026</td>
+        </tr>
+
+        <tr>
+          <td>FAC-2026-0409</td>
+          <td>Carlos Ruiz</td>
+          <td>Basic 20 Mbps</td>
+          <td><strong>$22.000</strong></td>
+          <td>1 ago 2026</td>
+        </tr>
+
+        <tr>
+          <td>FAC-2026-0408</td>
+          <td>Luis Herrera</td>
+          <td>Estándar 50 Mbps</td>
+          <td><strong>$35.000</strong></td>
+          <td>1 ago 2026</td>
+        </tr>
+
+        <tr>
+          <td>FAC-2026-0407</td>
+          <td>Sofía Torres</td>
+          <td>Premium 100 Mbps</td>
+          <td><strong>$45.000</strong></td>
+          <td>1 ago 2026</td>
+        </tr>
+
+      </tbody>
+
+    </table>
+  </div>
+</div>

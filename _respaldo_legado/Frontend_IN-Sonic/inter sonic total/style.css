@@ -1,0 +1,472 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+/* --- HEADER PRINCIPAL --- */
+.header-principal {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 15px 30px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.header-contenido {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo-marca {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo-inter {
+    color: #ffffff;
+}
+
+.logo-sonic {
+    color: #38bdf8;
+}
+
+.menu-container {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.nav-btn {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    transition: color 0.3s, background-color 0.3s;
+    font-size: 14px;
+}
+
+.nav-btn:hover {
+    color: #38bdf8;
+}
+
+/* --- ESTILO ACTIVO CON TEXTO VERDE (COMO LO TENÍAS) --- */
+.nav-btn.activo {
+    color: #4ade80 !important;
+    font-weight: bold;
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* --- BARRA DE BÚSQUEDA Y LUPA --- */
+.busqueda-area {
+    display: flex;
+    align-items: center;
+}
+
+.search-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-buscar {
+    background-color: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 8px 35px 8px 15px;
+    border-radius: 20px;
+    color: #ffffff;
+    outline: none;
+    font-size: 14px;
+    width: 220px;
+    transition: all 0.3s ease;
+}
+
+.input-buscar::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.input-buscar:focus {
+    background-color: rgba(255, 255, 255, 0.25);
+    border-color: #38bdf8;
+    width: 250px;
+}
+
+.search-icon {
+    position: absolute;
+    right: 15px;
+    color: #ffffff;
+    opacity: 0.7;
+    pointer-events: none;
+    font-size: 14px;
+}
+
+/* --- SECCIONES HERO Y SOPORTE --- */
+.mantenimiento-hero, .total-hero {
+    background: linear-gradient(135deg, #1e3a8a 0%, #0f172a 100%);
+    color: #ffffff;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.hero-contenido-mant, .hero-contenido-total {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.badge-soporte, .badge-total {
+    background-color: rgba(56, 189, 248, 0.2);
+    color: #38bdf8;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    display: inline-block;
+    margin-bottom: 15px;
+}
+
+.mantenimiento-hero h1, .total-hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.mantenimiento-hero p, .total-hero p {
+    color: #94a3b8;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.icon-badges-grid {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.ibadge {
+    background-color: #ffffff;
+    color: #1e293b;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 600;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+/* --- SECCIÓN DE SERVICIOS Y PLANES --- */
+.seccion-servicios-mant, .seccion-planes-total, .como-funciona-section, .seccion-formulario-mant {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contenedor-servicios, .contenedor-planes, .cf-container {
+    text-align: center;
+}
+
+.contenedor-servicios h2, .contenedor-planes h2, .cf-container h2 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #1e3a8a;
+}
+
+.sub-servicios {
+    color: #64748b;
+    margin-bottom: 40px;
+}
+
+.grid-servicios-mant, .grid-planes-total {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    text-align: left;
+    margin-top: 20px;
+}
+
+/* --- TARJETAS DE SERVICIOS Y PLANES --- */
+.card-servicio, .card-plan {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05);
+    border: 1px solid #e2e8f0;
+    transition: transform 0.3s ease;
+    position: relative;
+}
+
+.card-servicio:hover, .card-plan:hover {
+    transform: translateY(-5px);
+}
+
+.card-plan.popular {
+    border: 2px solid #1e3a8a;
+}
+
+.card-icon {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.card-servicio h3, .card-plan h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #1e293b;
+}
+
+.card-servicio p, .card-plan p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.tiempo-etiqueta {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 12px;
+    background-color: #f1f5f9;
+    padding: 4px 10px;
+    border-radius: 6px;
+    color: #475569;
+}
+
+/* --- ETIQUETAS Y BOTONES DE PLANES --- */
+.plan-tag {
+    font-size: 11px;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+    display: inline-block;
+    background-color: #e0f2fe;
+    color: #0284c7;
+    margin-bottom: 15px;
+}
+
+.plan-tag.destacado {
+    background-color: #dcfce7;
+    color: #10b981;
+}
+
+.precio-plan {
+    font-size: 32px;
+    font-weight: bold;
+    color: #1e293b;
+    margin-bottom: 5px;
+}
+
+.lista-beneficios {
+    list-style: none;
+    margin: 20px 0;
+    padding: 0;
+}
+
+.lista-beneficios li {
+    font-size: 14px;
+    color: #475569;
+    margin-bottom: 10px;
+}
+
+.btn-plan {
+    display: block;
+    text-align: center;
+    background-color: #f1f5f9;
+    color: #1e3a8a;
+    padding: 12px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: background 0.3s;
+}
+
+.btn-plan:hover {
+    background-color: #e2e8f0;
+}
+
+.btn-plan.principal {
+    background-color: #1e3a8a;
+    color: #ffffff;
+}
+
+.btn-plan.principal:hover {
+    background-color: #1d4ed8;
+}
+
+/* --- PASOS / CÓMO FUNCIONA --- */
+.pasos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    text-align: left;
+    margin-top: 30px;
+}
+
+.paso-item {
+    background-color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+
+.paso-num {
+    font-size: 22px;
+    font-weight: bold;
+    color: #2563eb;
+    margin-bottom: 10px;
+}
+
+.paso-item h4 {
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.paso-item p {
+    font-size: 13px;
+    color: #64748b;
+}
+
+/* --- FORMULARIO Y CONTACTO LATERAL --- */
+.form-container-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    align-items: center;
+}
+
+.img-tecnico {
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+    height: 250px;
+    margin-bottom: 20px;
+}
+
+.contacto-directo {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.contacto-item {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.c-icon {
+    width: 45px;
+    height: 45px;
+    background-color: #f1f5f9;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1e3a8a;
+    font-size: 18px;
+}
+
+/* --- ESTILO PARA EL ICONO OFICIAL DE WHATSAPP --- */
+.whatsapp-icon {
+    background-color: #25d366 !important;
+    color: #ffffff !important;
+    font-size: 20px;
+}
+
+.c-label {
+    font-size: 12px;
+    color: #64748b;
+    display: block;
+}
+
+.c-val {
+    font-size: 14px;
+    font-weight: bold;
+    color: #1e293b;
+}
+
+.form-caja-principal h2 {
+    font-size: 24px;
+    color: #1e3a8a;
+    margin-bottom: 5px;
+}
+
+.form-sub {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 25px;
+}
+
+.campo-grupo {
+    margin-bottom: 15px;
+}
+
+.campo-grupo label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 5px;
+}
+
+.campo-grupo input, .campo-grupo select, .campo-grupo textarea {
+    width: 100%;
+    padding: 10px 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.campo-grupo input:focus, .campo-grupo select:focus, .campo-grupo textarea:focus {
+    border-color: #2563eb;
+}
+
+.btn-enviar-solicitud {
+    width: 100%;
+    background-color: #1e3a8a;
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-enviar-solicitud:hover {
+    background-color: #1d4ed8;
+}
+
+/* --- RESPONSIVE MEDIA QUERIES --- */
+@media (max-width: 768px) {
+    .menu-container {
+        display: none;
+    }
+    .menu-toggle {
+        display: block;
+    }
+    .form-container-grid {
+        grid-template-columns: 1fr;
+    }
+}

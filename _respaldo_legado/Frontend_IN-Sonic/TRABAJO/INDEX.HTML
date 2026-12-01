@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iN-SONIC</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #eaebef;
+    color: #298da9;
+}
+
+.container {
+    width: 90%;
+    margin: auto;
+    padding: 20px;
+    
+}
+
+/* TITULOS */
+.section-title {
+    color: #4588c3;
+    letter-spacing: 3px;
+    font-size: 14px;
+    margin-top: 20px;
+}
+
+/* TARJETAS SUPERIORES */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.card {
+    background: linear-gradient(145deg, #d5d8dd, #d0d3da);
+    padding: 25px;
+    border-radius: 18px;
+    border: 1px solid #21a2b6;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
+
+.card h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+.card p {
+    color: #22b0c0;
+    margin-top: 10px;
+}
+
+/* TABLA */
+.table-box {
+    margin-top: 30px;
+    background: #bbe2d5;
+    border-radius: 15px;
+    border: 1px solid #a0b3ca;
+    overflow: hidden;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    text-align: left;
+    padding: 15px;
+    color: #2a90b2;
+    background: #090909;
+}
+
+td {
+    padding: 18px 15px;
+}
+
+tr {
+    border-bottom: 1px solid #1f2937;
+}
+
+tr:hover {
+    background: #1f2937;
+}
+
+.city {
+    font-weight: bold;
+}
+
+.sub {
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+/* ASPECTOS DESTACADOS */
+.features {
+    margin-top: 40px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.feature-card {
+    background: linear-gradient(145deg, #111827, #0f172a);
+    border-radius: 18px;
+    padding: 20px;
+    border: 1px solid #1f2937;
+}
+
+.feature-card h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+.feature-card p {
+    color: #9ca3af;
+    margin-top: 10px;
+}
+#hola {
+    margin-left: 20px;
+}
+
+</style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg" data-bs-theme="dark" style="background-color: darkslateblue;">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="../Fronend/fronend.html">IN-SONIC</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavDropdown">
+      <ul class="navbar-nav">
+        <li class="nav-item">
+          <a type="button" class="btn btn-light" href="usuarios.html" id="hola">USUARIOS</a>
+        </li>
+        <li class="nav-item">
+          <a type="button" class="btn btn-light" href="planes.html" id="hola">SISTEMA</a>
+        </li>
+        <li class="nav-item">
+          <a type="button" class="btn btn-light" href="facturacion.html" id="hola">FACTURACION</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false" id="hola">
+            resultados
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="soporte.html">Soporte</a></li>
+            <li><a class="dropdown-item" href="tiket.html">crear factura</a></li>
+            <li><a class="dropdown-item" href="registro.html">registrar usuario</a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+    <!-- ESTADO -->
+    <div class="section-title">ESTADO DE LA ORGANIZACIÓN</div>
+
+    <div class="cards">
+        <div class="card">
+            <h1>3 😵‍💫</h1>
+            <p>tikets abiertos</p>
+        </div>
+
+        <div class="card">
+            <h1>30 🩻</h1>
+            <p>facturas pendientes</p>
+        </div>
+
+        <div class="card">
+            <h1>1300👤</h1>
+            <p>usuarios registrados</p>
+        </div>
+
+        <div class="card">
+            <h1>$46,000🪙</h1>
+            <p>ingresos actuales ingresados</p>
+        </div>
+    </div>
+
+    <!-- TABLA -->
+    <div class="section-title">CLIENTES PAGOS ACTUALMENTE</div>
+
+    <div class="table-box">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>CLIENTE</th>
+                    <th>PLAN</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <div class="city">cli-001</div>
+                        <div class="sub">la Pista</div>
+                    </td>
+                    <td>Juan Garcia</td>
+                    <td>estandar</td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <div class="city">cli-002</div>
+                        <div class="sub">BC Place</div>
+                    </td>
+                    <td>María López</td>
+                    <td>premium</td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <div class="city">cli-003</div>
+                        <div class="sub">locutor Areialdo</div>
+                    </td>
+                    <td>Luis Rodríguez</td>
+                    <td>Ejecutivo</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <!-- ASPECTOS -->
+    <div class="features">
+        <div class="section-title">DISTRIBUCION DE PLANES</div>
+
+        <div class="feature-grid">
+            <div class="feature-card">
+                <h3>🌐Basico estandar 50mbs </h3>
+                <p>el mas usado actualmente con 540 usuarios actualmente</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🌎 premium 100 mbs</h3>
+                <p>muy buena opccion con mayor rendimiento con 200 usuarios.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>🎆 ejecutivo 200 mbs</h3>
+                <p>la opción más avanzada con el mayor ancho de banda para usuarios exigentes.</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

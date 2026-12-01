@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mi perfil</title>
+  <!-- Iconos de Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="usuario.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="title">Mi perfil</h1>
+
+    <!-- Banner Perfil -->
+    <div class="card profile-header">
+      <div class="avatar-container">
+        <div class="avatar">JO</div>
+        <i class="bi bi-camera camera-icon"></i>
+      </div>
+      <div class="profile-info">
+        <h2>Janner Osorio</h2>
+        <p>Juandani@gmail.com</p>
+      </div>
+    </div>
+
+    <!-- Información Personal -->
+    <div class="card">
+      <h2 class="section-title">Informacial Personal</h2>
+      <div class="info-grid">
+        
+        <!-- Formulario Izquierda -->
+        <div class="form-column">
+          <div class="form-group">
+            <label>Nombre y apellido</label>
+            <input type="text" class="input-field" placeholder="Janner miguel osorio chiquillo">
+          </div>
+          
+          <div class="form-group">
+            <label>correo electronico</label>
+            <input type="email" class="input-field" placeholder="Jannerchiquillo@gmail.com">
+          </div>
+
+          <div class="form-group">
+            <label>Telefono</label>
+            <input type="text" class="input-field" placeholder="+52 55 1234 5678">
+          </div>
+
+          <div class="form-group">
+            <label>Direccion Actual</label>
+            <input type="text" class="input-field" placeholder="Av. Reforma 123, Col. Centro">
+          </div>
+
+          <div class="form-group">
+            <label>Ciudad</label>
+            <input type="text" class="input-field" placeholder="Valledupar">
+          </div>
+
+          <button class="btn-save">
+            <i class="bi bi-journal-check"></i> Guardar cambios
+          </button>
+        </div>
+
+        <!-- Formulario Derecha / Seguridad -->
+        <div class="form-column">
+          <div class="form-group">
+            <label>Codigo postal</label>
+            <input type="text" class="input-field" placeholder="06000">
+          </div>
+
+          <div class="security-box">
+            <div class="security-item">
+              <div class="security-item-info">
+                <i class="bi bi-lock"></i>
+                <span>Cambiar tu contrseña</span>
+              </div>
+              <button class="btn-action">cambiar</button>
+            </div>
+
+            <div class="security-item">
+              <div class="security-item-info">
+                <i class="bi bi-shield-check"></i>
+                <span>Autenticación de Dos Factores</span>
+              </div>
+              <button class="btn-action">Activar</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Notificaciones -->
+    <div class="card">
+      <h2 class="section-title">Notificaciones</h2>
+      <p class="subtitle">Configura cómo quieres recibir notificaciones</p>
+
+      <div class="notifications-grid">
+        
+        <!-- Notificación 1 -->
+        <div class="notif-item">
+          <div class="notif-info">
+            <i class="bi bi-envelope"></i>
+            <div class="notif-text">
+              <h4>Notificaciones por Email</h4>
+              <p>Recibe actualizaciones por correo</p>
+            </div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <!-- Notificación 2 -->
+        <div class="notif-item">
+          <div class="notif-info">
+            <i class="bi bi-bell"></i>
+            <div class="notif-text">
+              <h4>Recordatorios de Factura</h4>
+              <p>Notificaciones cuando tienes facturas pendientes</p>
+            </div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" checked>
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <!-- Notificación 3 -->
+        <div class="notif-item">
+          <div class="notif-info">
+            <i class="bi bi-telephone"></i>
+            <div class="notif-text">
+              <h4>Notificaciones por SMS</h4>
+              <p>Recibe alertas importantes por mensaje</p>
+            </div>
+          </div>
+          <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <!-- Notificación 4 -->
+        <div class="notif-item">
+          <div class="notif-info">
+            <i class="bi bi-bell"></i>
+            <div class="notif-text">
+              <h4>Promociones y Ofertas</h4>
+              <p>Recibe información sobre nuevos planes y descuentos</p>
+            </div>
+          </div>
+          <label class="switch">
+            <input type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>

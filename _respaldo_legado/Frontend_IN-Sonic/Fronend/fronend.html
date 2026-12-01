@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>inter-sonic</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+    <!-- Barra de botonones -->
+    <nav class="navbar navbar-expand-lg" id="barra">
+  <div class="container-fluid">
+    <button class="btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#menuLateral" id="lateral">
+  <i class="bi bi-list" id="h"></i>
+
+</button>
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="../catalogo/catalogo.html" id="botones1">Catalogo</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="#" id="botones1">Internet Hogar</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="../arregro y mantenimiento/matenimento.html" id="botones2" >Arreglo y Mantenimento</a>
+        </li>
+        <li class="nav-item dropdown">
+         <a class="nav-link active" aria-current="page" href="../inter sonic total/total.html" id="botones3">Inter Sonic Total</a>
+        </li>
+         <li class="nav-item dropdown">
+         <a class="nav-link active" aria-current="page" href="../TRABAJO/INDEX.HTML" id="botones3">Administrador</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="¿Que quieres buscar?" aria-label="Search" id="busqueda"/>
+        <img src="../imagenes/WhatsApp Image 2026-03-24 at 5.24.18 PM.png" alt="" width="40" height="40" class="d-inline-block align-text-top">
+      </form>
+    </div>
+  </div>
+</nav>
+
+ <!-- Barra lateral -->
+<div class="offcanvas offcanvas-start" tabindex="-1" id="menuLateral" aria-labelledby="menuLateralLabel">
+  <div class="offcanvas-header">
+    <button type="button" class="salir" data-bs-dismiss="offcanvas" aria-label="Close">
+        <i class="bi bi-arrow-left"></i>
+    </button>
+  </div>
+  <div class="offcanvas-body"  id="menuLateral">
+    <H1>Hola Janner :)</H1>
+    <a class="nav-link active" aria-current="page" href="../facturas/facturas.html" id="facturas">
+      
+      <i class="bi bi-receipt" id="icono"></i>
+      Facturas
+    </a>
+  
+    <a class="nav-link active" aria-current="page" href="../metodo-de-pago/metodo.html" id="facturas">
+      
+      <i class="bi bi-credit-card" id="icono"></i>
+      
+      Metodos de pago
+
+    </a>
+
+    <a class="nav-link active" aria-current="page" href="../arregro y mantenimiento/matenimento.html" id="facturas">
+      
+      <i class="bi bi-gear" id="icono"></i>
+      
+      Ayuda
+    </a>
+    <a class="nav-link active" aria-current="page" href="../usuario/usuario.html" id="facturas" >
+      
+      <i class="bi bi-person" id="icono"></i>
+      Usuario
+    </a>
+    <div class="santiago">
+    <a href="../login/login.html" class="cerrar"> 
+      
+      <i class="bi bi-box-arrow-right" id="icono"></i>
+      
+      cerrar sesion
+
+    </a>
+    </div>
+  </div>
+</div>
+
+ <!-- arcodeon (anuncios) -->
+
+ <div id="carouselExampleIndicators" class="carousel slide">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+    <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="../imagenes/publicida uno.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="../imagenes/sonic 2.jpg" class="d-block w-100" alt="...">
+    </div>
+    <div class="carousel-item">
+      <img src="../imagenes/publicida 3.jpg" class="d-block w-100" alt="...">
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<h2>Inter sonic te trae red de buena calidad a las puertas de tu hogar</h2> <br> <br> <br> <br> <br>
+
+ <!-- cartas de ofertas -->
+
+<div class="d-flex justify-content-center flex-wrap gap-3">
+
+<div class="card" style="width: 18rem;">
+  <div class="card-body" id="carta1">
+    <h5 class="card-title">400 Megas</h5>
+    </div>
+    <div class="card-body">
+    <p class="card-text"> <i class="bi bi-wifi"></i> Internet de 400 Megas</p>
+     <p class="card-text"> <i class="bi bi-currency-dollar"> </i> 60.000/Mes</p>
+    <a href="#" class="btn btn-primary" id="llama">Llama ahora</a> <br> <br>
+    <a href="#" class="btn btn-primary" id="compra">Compra en linea</a>
+  </div>
+</div>
+
+
+
+<div class="card" style="width: 18rem;">
+  <div class="card-body" id="carta1">
+    <h5 class="card-title">500 Megas</h5>
+    </div>
+    <div class="card-body">
+    <p class="card-text"> <i class="bi bi-wifi"></i> Internet de 500 Megas</p>
+     <p class="card-text"> <i class="bi bi-currency-dollar"> </i> 70.000/Mes</p>
+    <a href="#" class="btn btn-primary" id="llama">Llama ahora</a> <br> <br>
+    <a href="#" class="btn btn-primary" id="compra">Compra en linea</a>
+  </div>
+</div>
+
+
+
+<div class="card" style="width: 18rem;">
+  <div class="card-body" id="carta1">
+    <h5 class="card-title">700 Megas</h5>
+    </div>
+    <div class="card-body">
+    <p class="card-text"> <i class="bi bi-wifi"></i> Internet de 700 Megas</p>
+     <p class="card-text"> <i class="bi bi-currency-dollar"> </i> 90.000/Mes</p>
+    <a href="#" class="btn btn-primary" id="llama">Llama ahora</a> <br> <br>
+    <a href="#" class="btn btn-primary" id="compra">Compra en linea</a>
+  </div>
+</div>
+
+
+<div class="card" style="width: 18rem;">
+  <div class="card-body" id="carta1">
+    <h5 class="card-title">900 Megas</h5>
+    </div>
+    <div class="card-body">
+    <p class="card-text"> <i class="bi bi-wifi"></i> Internet de 900 Megas</p>
+     <p class="card-text"> <i class="bi bi-currency-dollar"> </i> 115.000/Mes</p>
+    <a href="#" class="btn btn-primary" id="llama">Llama ahora</a> <br> <br>
+    <a href="#" class="btn btn-primary" id="compra">Compra en linea</a>
+  </div>
+</div>
+</div> <br> <br> <br> <br> <br>
+
+ <!-- pie de pagina -->
+<footer class="final">
+  <div  class="soporte">
+    <a href="" class="manual">Soporte</a>
+    <a href="" class="manual">Mi inter sonic</a>
+    <a href="" class="manual">Internet</a>
+    <a href="" class="manual">Ayuda</a>
+    <a href="" class="manual">Atencion al cliente</a>
+    <a href="" class="manual">Avisos legales</a>
+    <img src="../imagenes/watsap.png" alt=""  width="40" height="40" class="watsap">
+   <h4 class="numero">33343252</h4>
+    <h4 class="telefono"> <i class="bi bi-telephone"></i> 33343252</h4>
+    </div>
+</footer>
+</body>
+</html>
